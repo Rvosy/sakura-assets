@@ -1,0 +1,11 @@
+# 本仓库用于承载 GitHub Release 资产，资源文件请直接上传到 Release。
+# 避免把本地大文件误提交到普通 Git 历史中。
+/card/
+/model/
+
+# 常见本地压缩/分卷临时产物
+*.7z
+*.7z.*
+*.zip
+*.part
+*.tmp
